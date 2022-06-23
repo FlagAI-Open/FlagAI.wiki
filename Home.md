@@ -2,6 +2,9 @@ Welcome to the FlagAI wiki!
 
 The roadmap of FlagAI:
 
+release v1.0.8
+ - [ ] add support for BMTrain (https://github.com/OpenBMB/BMTrain)
+
 release v1.0.7
  - [ ] add support for multi-model model (to be decided)
 
