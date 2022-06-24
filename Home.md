@@ -14,6 +14,6 @@ release v1.0.6
 
 release v1.0.5 
 
- - [ ] add support for OPT models (https://github.com/facebookresearch/metaseq)
+ - [x] add support for OPT models (https://github.com/facebookresearch/metaseq)
 
  
