@@ -10,7 +10,7 @@ release v1.3.0
 
 release v1.2.0
 
- - [ ] add support for ViT models (https://github.com/google-research/vision_transformer)
+ - [x] add support for ViT models (https://github.com/google-research/vision_transformer)
 
 release v1.1.0 
 
